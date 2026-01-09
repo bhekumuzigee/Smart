@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Available Rewards & Assistance</title>
+
+<style>
+:root {
+  --primary: #7b3fe4;
+  --secondary: #121212;
+  --text: #ffffff;
+  --muted: #b9b9b9;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0c0c0c, #1a1a1a);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 24px;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(123,63,228,0.15);
+  color: #c9a8ff;
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 22px 0;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.offer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.offer span {
+  color: #9affc1;
+}
+
+.cta-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(135deg, #8f5bff, #5c2cff);
+  color: white;
+  text-decoration: none;
+  padding: 18px;
+  font-size: 18px;
+  border-radius: 14px;
+  font-weight: 600;
+  margin-top: 22px;
+  box-shadow: 0 10px 30px rgba(123,63,228,0.35);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+.footer {
+  margin-top: 26px;
+  font-size: 12px;
+  color: #8a8a8a;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="badge">Limited Availability</div>
+
+  <h1>Check Available Rewards & Assistance</h1>
+
+  <p>
+    Some users may qualify for gift cards, brand rewards, or financial assistance
+    based on eligibility and location.
+  </p>
+
+  <div class="card">
+    <div class="offer">
+      <div>Shopping Rewards</div>
+      <span>Up to $750</span>
+    </div>
+    <div class="offer">
+      <div>Food & Coffee Cards</div>
+      <span>Up to $100</span>
+    </div>
+    <div class="offer">
+      <div>Assistance Programs</div>
+      <span>Apply Today</span>
+    </div>
+    <div class="offer">
+      <div>More Offers</div>
+      <span>Auto-Matched</span>
+    </div>
+  </div>
+
+  <a class="cta-btn" href="https://glstrk.com/?offer_ids=MjI4MiwxNzQxLDI1NTcsMjM3MQ%3D%3D&affiliate_id=NzUyMTE%3D&source=WmV1cw%3D%3D">
+    Check Eligibility Now
+  </a>
+
+  <div class="footer">
+    No purchase required • Availability may vary • Terms apply
+  </div>
+
+</div>
+</body>
+</html>
